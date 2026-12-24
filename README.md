@@ -1,6 +1,6 @@
 # Ahnaf Shahriar
 
-Student first — student at Notre Dame College, Dhaka. Design, web & AI are things I love doing alongside my studies.
+I am a student at Notre Dame College, Dhaka. Design, web & AI are things I love doing alongside my studies.
 
 **Portfolio:** [ahnafshahriar888-spec.github.io](https://ahnafshahriar888-spec.github.io/)
 
